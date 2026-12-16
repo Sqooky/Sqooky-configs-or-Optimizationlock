@@ -259,7 +259,7 @@ GameInfo
             Mod   "citadel"
             Write "citadel"
             Game  "citadel/custom"
-            Game  "citadel/addons"
+         //   Game  "citadel/addons"
             Game  "citadel"
             Game  "core"
         }
