@@ -811,7 +811,7 @@ GameInfo
         citadel_camera_use_vmdl_flatten_vertical      "false"      // default: "true"  | Setting this command to false should improve responsiveness of mouse input but makes Rem, Venator, AND ESPICIALLY RAT KING's cameras move downwards when aiming down scope. Not exactly a dealbreaker but might be undesirable for some.
         citadel_per_weapon_per_surface_impact_effects "false"      // default: "true"  | Reduces the visuals for bullet tracers. This will disable the radius of yamato right click.
         citadel_portrait_world_renderer_off           "true"       // default: "false" | Disables character models in shop and endgame screen
-        citadel_trooper_glow_disabled                 "\"true\" k" // default: "false" | true = Disable friendly/enemy minion glow.
+        citadel_trooper_glow_disabled                 "true"       // default: "false" | true = Disable friendly/enemy minion glow.
         citadel_use_pvs_for_players                   "true"       // default: "false" | This is a weird command, it will cause players to be culled at certain distances, which can be undesirable if trying to hyperline or snipe on vindicta. For that reason it has been disabled, although if you don't need to shoot people from stupidly far away you should set it to true.
         cl_phys_enabled                               "false"      // default: "true"  | Disables all physics. This means ragdolls just maintain the last pose and boxes don't fall over
         mat_colorcorrection                           "false"      // default: "false"     | Disables/ Enables color correction (game looks less vibrant when off).
@@ -819,7 +819,7 @@ GameInfo
         r_size_cull_threshold                         "0.9"        // default: "0.8"   | This will control the distance trooper healthbars and boxes stop rendering *Culls small objects sooner based on screen size threshold (higher = more culling).
         sc_screen_size_lod_scale_override             "0.0001"     // default: "-1"    | Controls LOD scale. Lower values will make sinners and playermodels look worse "my sinner's lights are little triangles"
         steam_inputhandler_enabled                    "true"       // default: "true"  | This disables controller support when set to false. Setting to false should improve performance if you're not on a steam deck, but some people are, and I don't want an influx of "why no work with controller"
-        r_texture_eager_eviction                      "true"      // default: "false" | !!!!!!!PLEASE READ!!!!!!! if you have your game's performance get worse over multiple matches due to escalating vram allocation, please try setting this command to TRUE and testing. The valve dev I am in contact with said that this should improve vram allocation if you're expericing a "memory leak"
+        r_texture_eager_eviction                      "true"       // default: "false" | !!!!!!!PLEASE READ!!!!!!! if you have your game's performance get worse over multiple matches due to escalating vram allocation, please try setting this command to TRUE and testing. The valve dev I am in contact with said that this should improve vram allocation if you're expericing a "memory leak"
 
         // --- Render Distance ---
         r_farz       "6000" // default: "-1"    | This controls the far clipping plane, ie building/player popin
